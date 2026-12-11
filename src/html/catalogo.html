@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="../css/base.css">
+    <link rel="stylesheet" href="../css/catalogo.css">
+
+    <title>Catálogo | Mola Eventos</title>
+</head>
+
+<body>
+
+    <!-- ENCABEZADO -->
+    <header class="encabezado-sitio">
+        <a class="enlace-logo" href="../index.html">
+            <img src="../recursos/imagenes/logo.png" alt="Mola Eventos, ir al inicio" width="100">
+        </a>
+        <button type="button" class="boton-menu" id="boton-menu" aria-expanded="false" aria-controls="navegacion-principal">
+            <span class="boton-menu-icono" aria-hidden="true"></span>
+            <span class="sr-only">Menú</span>
+        </button>
+        <nav class="navegacion-principal" id="navegacion-principal" aria-label="Navegación principal">
+            <ul class="menu-principal">
+                <li><a href="../index.html">Inicio</a></li>
+                <li><a href="./catalogo.html" aria-current="page">Catálogo</a></li>
+                <li><a href="./servicios.html">Servicios</a></li>
+                <li><a href="./sobre-nosotros.html">Sobre nosotros</a></li>
+                <li><a href="./contacto.html">Contacto</a></li>
+            </ul>
+        </nav>
+        <div class="acciones-encabezado">
+            <a class="boton boton-oscuro" href="./catalogo.html">Ver catálogo</a>
+            <a href="./cotizacion.html" aria-label="Ver carrito de compras">
+                <img class="icono-carrito" src="../recursos/imagenes/carrito-de-compras.png" alt="" width="30">
+            </a>
+        </div>
+    </header>
+
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main class="contenedor-catalogo">
+
+        <!-- TÍTULO Y BUSCADOR -->
+        <section class="encabezado-catalogo">
+
+            <div class="introduccion-catalogo">
+
+                <nav class="migas-pan" aria-label="Ruta de navegación">
+                    <p>
+                        <small>
+                            <a href="../index.html">INICIO</a> /
+                            <span aria-current="page">CATÁLOGO</span>
+                        </small>
+                    </p>
+                </nav>
+
+                <h1 class="titulo-catalogo">
+                    Catálogo de mobiliario
+                </h1>
+
+                <p class="descripcion-catalogo">
+                    Elegí los productos que necesitás para tu evento.
+                </p>
+
+            </div>
+
+            <search>
+                <form class="buscador-catalogo" id="formulario-busqueda">
+
+                    <label for="buscar-producto">
+                        Buscar productos
+                    </label>
+
+                    <input
+                        type="search"
+                        id="buscar-producto"
+                        name="busqueda"
+                        class="campo-busqueda"
+                        placeholder="¿Qué estás buscando?"
+                    >
+
+                </form>
+            </search>
+
+        </section>
+
+
+        <!-- DISTRIBUCIÓN DEL CATÁLOGO -->
+        <div class="distribucion-catalogo">
+
+
+            <!-- PANEL DE FILTROS -->
+            <aside class="panel-filtros" aria-label="Filtros del catálogo">
+
+                <!-- FILTRO POR CATEGORÍA -->
+                <section class="grupo-filtro">
+
+                    <h2 class="titulo-filtro">
+                        Categorías
+                    </h2>
+
+                    <ul class="lista-categorias">
+
+                        <li>
+                            <a
+                                href="#"
+                                class="boton-categoria categoria-activa"
+                                data-categoria="todas"
+                            >
+                                Todas
+                                <span
+                                    class="cantidad-categoria"
+                                    id="cantidad-categoria"
+                                >0</span>
+                            </a>
+                        </li>
+
+                        <li>
+                            <a
+                                href="#"
+                                class="boton-categoria"
+                                data-categoria="mesas"
+                            >
+                                Mesas
+                            </a>
+                        </li>
+
+                        <li>
+                            <a
+                                href="#"
+                                class="boton-categoria"
+                                data-categoria="sillas"
+                            >
+                                Sillas
+                            </a>
+                        </li>
+
+                        <li>
+                            <a
+                                href="#"
+                                class="boton-categoria"
+                                data-categoria="livings"
+                            >
+                                Livings
+                            </a>
+                        </li>
+
+                        <li>
+                            <a
+                                href="#"
+                                class="boton-categoria"
+                                data-categoria="gazebos"
+                            >
+                                Gazebos
+                            </a>
+                        </li>
+
+                        <li>
+                            <a
+                                href="#"
+                                class="boton-categoria"
+                                data-categoria="carpas"
+                            >
+                                Carpas
+                            </a>
+                        </li>
+
+                    </ul>
+
+                </section>
+
+
+                <!-- FILTRO POR PRECIO -->
+                <section class="grupo-filtro">
+
+                    <h2 class="titulo-filtro">
+                        Precio
+                    </h2>
+
+                    <div class="rango-precios">
+
+                        <label class="campo-precio">
+
+                            <span>Desde</span>
+
+                            <input
+                                type="number"
+                                id="precio-minimo"
+                                name="precio-minimo"
+                                placeholder="$ 0"
+                                min="0"
+                            >
+
+                        </label>
+
+                        <label class="campo-precio">
+
+                            <span>Hasta</span>
+
+                            <input
+                                type="number"
+                                id="precio-maximo"
+                                name="precio-maximo"
+                                placeholder="$ 100.000+"
+                                min="0"
+                            >
+
+                        </label>
+
+                    </div>
+
+                </section>
+
+
+                <!-- FILTRO POR TIPO DE EVENTO -->
+                <section class="grupo-filtro">
+
+                    <h2 class="titulo-filtro">
+                        Tipo de evento
+                    </h2>
+
+                    <ul class="lista-eventos">
+
+                        <li>
+                            <label class="opcion-evento">
+
+                                <input
+                                    type="checkbox"
+                                    name="evento"
+                                    value="social"
+                                >
+
+                                <span>Social</span>
+
+                            </label>
+                        </li>
+
+                        <li>
+                            <label class="opcion-evento">
+
+                                <input
+                                    type="checkbox"
+                                    name="evento"
+                                    value="corporativo"
+                                >
+
+                                <span>Corporativo</span>
+
+                            </label>
+                        </li>
+
+                        <li>
+                            <label class="opcion-evento">
+
+                                <input
+                                    type="checkbox"
+                                    name="evento"
+                                    value="infantil"
+                                >
+
+                                <span>Infantil</span>
+
+                            </label>
+                        </li>
+
+                    </ul>
+
+                </section>
+
+                <button
+                    type="button"
+                    class="boton-limpiar"
+                    id="limpiar-filtros"
+                >
+                    Limpiar filtros
+                </button>
+
+            </aside>
+
+
+            <!-- GRILLA DE PRODUCTOS -->
+            <section
+                class="grilla-productos"
+                id="grilla-productos"
+                aria-label="Productos disponibles"
+                aria-live="polite"
+            >
+
+                <!--
+                    Las tarjetas de los productos se generarán
+                    dinámicamente mediante JavaScript.
+                -->
+
+            </section>
+
+
+            <!-- RESUMEN DEL PEDIDO -->
+            <aside class="resumen-pedido" id="resumen-pedido" aria-labelledby="id-titulo-pedido">
+
+                <div class="encabezado-pedido">
+
+                    <h2 class="titulo-pedido" id="id-titulo-pedido">
+                        Tu pedido
+                    </h2>
+
+                    <span
+                        class="cantidad-pedido"
+                        id="cantidad-pedido"
+                    >0</span>
+
+                </div>
+
+
+                <!-- PRODUCTOS SELECCIONADOS -->
+                <ul class="lista-pedido" id="lista-pedido">
+
+                    <!-- JavaScript insertará los productos seleccionados. -->
+
+                </ul>
+
+
+                <!-- TOTAL -->
+                <div class="total-pedido">
+
+                    <span class="texto-total">
+                        Subtotal
+                    </span>
+
+                    <strong
+                        class="importe-total"
+                        id="importe-total"
+                    >
+                        $0
+                    </strong>
+
+                </div>
+
+                <p class="aclaracion-pedido">
+                    Los importes son orientativos y están sujetos a disponibilidad.
+                </p>
+
+                <a
+                    href="./cotizacion.html"
+                    class="boton-confirmar"
+                    id="ver-pedido"
+                    style="display: block; text-align: center; text-decoration: none;"
+                >
+                    Ver pedido
+                </a>
+
+                <p class="mensaje-pedido">
+                    Revisá los productos y las cantidades antes de continuar.
+                </p>
+
+            </aside>
+
+        </div>
+
+    </main>
+
+
+    <!-- PIE DE PÁGINA -->
+    <footer class="pie-sitio">
+
+        <div class="pie-sitio-contenido">
+
+            <!-- LOGO Y COPYRIGHT -->
+            <div>
+
+                <img
+                    src="../recursos/imagenes/logo.png"
+                    alt="Logo de Mola Eventos"
+                    width="100"
+                >
+
+                <p>
+                    &copy; 2026 Mola Eventos. Todos los derechos reservados.
+                </p>
+
+            </div>
+
+
+            <!-- NAVEGACIÓN -->
+            <div>
+
+                <h2 class="pie-sitio-titulo">Navegación</h2>
+
+                <ul>
+                    <li><a href="../index.html">Inicio</a></li>
+                    <li><a href="./catalogo.html">Catálogo</a></li>
+                    <li><a href="./servicios.html">Servicios</a></li>
+                    <li><a href="./sobre-nosotros.html">Sobre nosotros</a></li>
+                    <li><a href="./contacto.html">Contacto</a></li>
+                </ul>
+
+            </div>
+
+
+            <!-- CONTACTO -->
+            <div>
+
+                <h2 class="pie-sitio-titulo">Contacto</h2>
+
+                <address>
+                    <p>3517027534</p>
+                    <p>Instagram / Facebook: @molaeventos.cba</p>
+                    <p>livingsmola@gmail.com</p>
+                    <p>Córdoba, Argentina</p>
+                </address>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT DEL CATÁLOGO -->
+    <script type="module" src="../js/catalogo.js"></script>
+
+    <script type="module" src="../js/menu.js"></script>
+</body>
+
+</html>

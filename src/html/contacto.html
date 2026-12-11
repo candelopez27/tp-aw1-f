@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/base.css">
+    <link rel="stylesheet" href="../css/contacto.css">
+    <title>Contacto - Mola Eventos</title>
+</head>
+<body>
+    <header class="encabezado-sitio">
+        <a class="enlace-logo" href="../index.html">
+            <img src="../recursos/imagenes/logo.png" alt="Mola Eventos, ir al inicio" width="100">
+        </a>
+        <button type="button" class="boton-menu" id="boton-menu" aria-expanded="false" aria-controls="navegacion-principal">
+            <span class="boton-menu-icono" aria-hidden="true"></span>
+            <span class="sr-only">Menú</span>
+        </button>
+        <nav class="navegacion-principal" id="navegacion-principal" aria-label="Navegación principal">
+            <ul class="menu-principal">
+                <li><a href="../index.html">Inicio</a></li>
+                <li><a href="./catalogo.html">Catálogo</a></li>
+                <li><a href="./servicios.html">Servicios</a></li>
+                <li><a href="./sobre-nosotros.html">Sobre nosotros</a></li>
+                <li><a href="./contacto.html" aria-current="page">Contacto</a></li>
+            </ul>
+        </nav>
+        <div class="acciones-encabezado">
+            <a class="boton boton-oscuro" href="./catalogo.html">Ver catálogo</a>
+            <a href="./cotizacion.html" aria-label="Ver carrito de compras">
+                <img class="icono-carrito" src="../recursos/imagenes/carrito-de-compras.png" alt="" width="30">
+            </a>
+        </div>
+    </header>
+
+    <main class="contenedor-contacto">
+        <!-- Navegación interna / Migas de pan -->
+        <nav class="migas-pan" aria-label="Ruta de navegación">
+            <p><small><a href="../index.html">INICIO</a> / <span aria-current="page">CONTACTO</span></small></p>
+        </nav>
+
+        <header class="encabezado-contacto">
+            <small class="etiqueta-seccion">ATENCIÓN &amp; ASESORÍA</small>
+            <h1>Contacto</h1>
+            <p>Ponete en contacto con nosotros para asesorarte sobre tu evento</p>
+            <p class="parrafo-italica">Creamos puestas en escena exclusivas con curaduría y dedicación absoluta</p>
+        </header>
+
+        <div class="grid-contacto">
+            <!-- COLUMNA IZQUIERDA: CANALES -->
+            <div class="columna-info-contacto">
+                <section class="card-canales">
+                    <h2>Canales de atención directa</h2>
+                    
+                    <div class="canal-item">
+                        <div>
+                            <h3>TELÉFONO &amp; WHATSAPP</h3>
+                            <address>
+                                <a href="tel:+543517027534">+54 351 7027534</a>
+                                <a href="https://wa.me/5493517027534" class="link-wa" target="_blank" rel="noopener noreferrer">ESCRIBIR POR WHATSAPP →</a>
+                            </address>
+                        </div>
+                    </div>
+
+                    <div class="canal-item">
+                        <div>
+                            <h3>CORREO ELECTRÓNICO</h3>
+                            <address>
+                                <a href="mailto:livingsmola@gmail.com">livingsmola@gmail.com</a>
+                            </address>
+                            <p><small>Atención corporativa y particulares</small></p>
+                        </div>
+                    </div>
+
+                    <div class="canal-item">
+                        <div>
+                            <h3>ÁREA DE COBERTURA</h3>
+                            <p>Córdoba Capital, Sierras Chicas y alrededores, Argentina</p>
+                        </div>
+                    </div>
+
+                    <div class="canal-item">
+                        <div>
+                            <h3>HORARIO DE ATENCIÓN</h3>
+                            <p><strong>Lunes a Viernes de 9:00 a 18:00 hs</strong></p>
+                            <p><small>Sábados de 9:00 a 14:00 hs</small></p>
+                        </div>
+                    </div>
+
+                    <div class="bloque-asesoria">
+                        <h3>Asesoramiento Personalizado</h3>
+                        <p>Acompañamos a wedding planners, empresas y particulares con planos de distribución, selección curada de texturas y logística integral.</p>
+                    </div>
+                </section>
+            </div>
+
+            <!-- COLUMNA DERECHA: FORMULARIO DETALLADO -->
+            <section class="columna-formulario">
+                <small class="etiqueta-seccion">INICIEMOS LA CONVERSACIÓN</small>
+                <h2>Envianos tu consulta</h2>
+                <p>Completá los datos y un asesor de Mola Eventos te contactará con una propuesta personalizada.</p>
+
+                <form action="#" method="post" class="formulario-contacto">
+                    <div class="grupo-formulario">
+                        <label for="id-nombre-contacto">NOMBRE Y APELLIDO *</label>
+                        <input type="text" id="id-nombre-contacto" name="nombre" placeholder="Ej. Camila Soler" required>
+                    </div>
+
+                    <div class="grupo-formulario">
+                        <label for="id-tel-contacto">TELÉFONO / WHATSAPP *</label>
+                        <input type="tel" id="id-tel-contacto" name="telefono" placeholder="+54 9 351 ..." required>
+                    </div>
+
+                    <div class="grupo-formulario">
+                        <label for="id-email-contacto">CORREO ELECTRÓNICO *</label>
+                        <input type="email" id="id-email-contacto" name="email" placeholder="tu@email.com" required>
+                    </div>
+
+                    <div class="grupo-formulario">
+                        <label for="id-direccion-evento">DIRECCIÓN EXACTA DEL EVENTO</label>
+                        <input type="text" id="id-direccion-evento" name="direccion" placeholder="Ej. Av. Colón 1234, Córdoba, Argentina"> 
+                    </div>
+
+                    <div class="grupo-formulario">
+                        <label for="id-fecha-y-hora">FECHA Y HORA DEL EVENTO</label>
+                        <input type="datetime-local" id="id-fecha-y-hora" name="fecha-hora">
+                    </div>    
+
+                    <div class="grupo-formulario">
+                        <label for="id-tipo">TIPO DE EVENTO *</label>
+                        <select id="id-tipo" name="tipo-evento" required>
+                            <option value="" disabled selected>Seleccioná una opción</option>
+                            <option value="social">Social</option>
+                            <option value="corporativo">Corporativo</option>
+                            <option value="infantil">Infantil</option>
+                            <option value="otro">Otro</option>
+                        </select>
+                    </div>
+
+                    <div class="grupo-formulario">
+                        <label for="id-disponibilidad-horaria">Disponibilidad horaria para la entrega y retiro</label>
+                        <input type="text" id="id-disponibilidad-horaria" name="disponibilidad-horaria" placeholder="Ej. Lunes de 18 a 22 hs">
+                    </div>
+
+                    <div class="grupo-formulario">
+                        <label for="id-invitados">INVITADOS ESTIMADOS (APROX.)</label>
+                        <input type="number" id="id-invitados" name="invitados" placeholder="Ej. 120 personas" min="1">
+                    </div>
+
+                    <div class="grupo-formulario">
+                        <label for="id-mensaje-detalle">MENSAJE O CONSULTA DETALLADA *</label>
+                        <textarea id="id-mensaje-detalle" name="mensaje" rows="4" required placeholder="Contanos fecha tentativa, lugar, cantidad estimada de invitados, estilo de mobiliario deseado o dudas específicas..."></textarea>
+                    </div>
+
+                    <button type="submit" class="boton boton-principal">ENVIAR CONSULTA →</button>
+                    <p class="nota-seguridad"><small>Respondemos en menos de 24 horas hábiles. Tu información está estrictamente protegida.</small></p>
+                </form>
+            </section>
+        </div>
+
+        <!-- SECCIÓN INFERIOR: TARJETAS DE GARANTÍA Y SERVICIOS -->
+        <section class="tarjetas-garantia">
+            <article class="tarjeta-garantia-item">
+                <small>GARANTÍA DE SERVICIO</small>
+                <h3>Logística puntual y montaje cuidado</h3>
+                <p>Nos encargamos del traslado, descarga, armado y retiro de cada pieza con equipo técnico calificado para preservar la integridad de cada locación.</p>
+            </article>
+
+            <article class="tarjeta-garantia-item">
+                <small>PROCESO DE RESERVA</small>
+                <h3>Cotizaciones detalladas en 24h</h3>
+                <p>Recibirás un presupuesto formal desglosado con fotos de los elementos, disponibilidad en calendario y términos claros sin sorpresas.</p>
+            </article>
+
+            <article class="tarjeta-garantia-item">
+                <small>ATENCIÓN TELEFÓNICA</small>
+                <h3>¿Tenés un evento urgente?</h3>
+                <p>Si tu fecha es dentro de los próximos 7 días, contactanos directamente por WhatsApp para chequear disponibilidad de stock en tiempo real.</p>
+            </article>
+        </section>
+    </main>
+
+    <footer class="pie-sitio">
+        <div class="pie-sitio-contenido">
+            <!-- Columna 1: logo y copyright -->
+            <div>
+                <img src="../recursos/imagenes/logo.png" alt="logo de mola, solo letras" width="100">
+                <p>&copy; 2026 Mola Eventos. Todos los derechos reservados.</p>
+            </div>
+            <!-- Columna 2: Navegación -->
+            <div>
+                <h2 class="pie-sitio-titulo">Navegación</h2>
+                <ul>
+                    <li><a href="../index.html">Inicio</a></li>
+                    <li><a href="./catalogo.html">Catálogo</a></li>
+                    <li><a href="./servicios.html">Servicios</a></li>
+                    <li><a href="./sobre-nosotros.html">Sobre nosotros</a></li>
+                    <li><a href="./contacto.html">Contacto</a></li>
+                </ul>
+            </div>
+            <!-- Columna 3: contacto -->
+            <div>
+                <h2 class="pie-sitio-titulo">Contacto</h2>
+                <address>
+                    <p>+54 351 7027534</p>
+                    <p>Instagram/ Facebook: @molaeventos.cba</p>
+                    <p>livingsmola@gmail.com</p>
+                    <p>Córdoba, Argentina</p>
+                </address>
+            </div>
+        </div>
+    </footer>
+    <script type="module" src="../js/menu.js"></script>
+</body>
+</html>

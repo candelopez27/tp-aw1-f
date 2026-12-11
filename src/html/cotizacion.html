@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/base.css">
+    <link rel="stylesheet" href="../css/cotizacion.css">
+    <title>Cotización | Mola Eventos</title>
+</head>
+<body>
+    <header class="encabezado-sitio">
+        <a class="enlace-logo" href="../index.html">
+            <img src="../recursos/imagenes/logo.png" alt="Mola Eventos, ir al inicio" width="100">
+        </a>
+        <button type="button" class="boton-menu" id="boton-menu" aria-expanded="false" aria-controls="navegacion-principal">
+            <span class="boton-menu-icono" aria-hidden="true"></span>
+            <span class="sr-only">Menú</span>
+        </button>
+        <nav class="navegacion-principal" id="navegacion-principal" aria-label="Navegación principal">
+            <ul class="menu-principal">
+                <li><a href="../index.html">Inicio</a></li>
+                <li><a href="./catalogo.html">Catálogo</a></li>
+                <li><a href="./servicios.html">Servicios</a></li>
+                <li><a href="./sobre-nosotros.html">Sobre nosotros</a></li>
+                <li><a href="./contacto.html">Contacto</a></li>
+            </ul>
+        </nav>
+        <div class="acciones-encabezado">
+            <a class="boton boton-oscuro" href="./catalogo.html">Ver catálogo</a>
+            <a href="./cotizacion.html" aria-label="Ver carrito de compras">
+                <img class="icono-carrito" src="../recursos/imagenes/carrito-de-compras.png" alt="" width="30">
+            </a>
+        </div>
+    </header>
+
+    <main class="contenedor-cotizacion">
+        <!-- NAVEGACIÓN -->
+        <nav class="migas-pan" aria-label="Ruta de navegación">
+            <p><small><a href="../index.html">INICIO</a> / <a href="./catalogo.html">CATÁLOGO</a> / <span aria-current="page">COTIZACIÓN</span></small></p>
+        </nav>
+
+        <header class="encabezado-cotizacion">
+            <h1>Tu pedido</h1>
+            <p>Revisá los productos y completá los datos para solicitar tu cotización.</p>
+        </header>
+
+        <!-- FORMULARIO GLOBAL DE COTIZACIÓN -->
+        <form action="#" method="post" id="form-cotizacion">
+
+            <!-- SECCIÓN IZQUIERDA: PRODUCTOS Y DATOS -->
+            <div class="columna-principal">
+
+                <!-- Productos Seleccionados (se dibujan desde js/cotizacion.js) -->
+                <fieldset class="productos-seleccionados">
+                    <legend>Productos seleccionados</legend>
+
+                    <ul class="lista-carrito" id="lista-carrito"></ul>
+
+                    <p class="carrito-vacio" id="carrito-vacio" tabindex="-1" hidden>
+                        Tu pedido está vacío.
+                        <a href="./catalogo.html">Elegí productos en el catálogo</a>.
+                    </p>
+                </fieldset>
+
+                <!-- Datos del evento y adicionales -->
+                <div class="bloque-inferior-grid">
+                    <fieldset class="datos-evento">
+                        <legend>Datos del evento</legend>
+
+                        <div>
+                            <label for="id-nombre-cotizacion">Nombre y apellido *</label>
+                            <input type="text" id="id-nombre-cotizacion" name="nombre"
+                                   placeholder="Ej.: Valentina Giménez"
+                                   autocomplete="name" minlength="3" maxlength="80"
+                                   aria-describedby="error-nombre" required>
+                            <p class="error-campo" id="error-nombre" hidden></p>
+                        </div>
+
+                        <div>
+                            <label for="id-telefono-cotizacion">Teléfono *</label>
+                            <input type="tel" id="id-telefono-cotizacion" name="telefono"
+                                   placeholder="Ej.: 351 123 4567"
+                                   autocomplete="tel" inputmode="tel"
+                                   pattern="[+0-9\(\)\s\-]{8,20}" maxlength="20"
+                                   aria-describedby="error-telefono" required>
+                            <p class="error-campo" id="error-telefono" hidden></p>
+                        </div>
+
+                        <div>
+                            <label for="id-email-cotizacion">Email *</label>
+                            <input type="email" id="id-email-cotizacion" name="email"
+                                   placeholder="nombre@ejemplo.com"
+                                   autocomplete="email" maxlength="254"
+                                   aria-describedby="error-email" required>
+                            <p class="error-campo" id="error-email" hidden></p>
+                        </div>
+
+                        <div class="grupo-inline">
+                            <div>
+                                <label for="id-fecha-cotizacion">Fecha del evento *</label>
+                                <input type="date" id="id-fecha-cotizacion" name="fecha"
+                                       aria-describedby="error-fecha" required>
+                                <p class="error-campo" id="error-fecha" hidden></p>
+                            </div>
+                            <div>
+                                <label for="id-hora-cotizacion">Hora del evento *</label>
+                                <input type="time" id="id-hora-cotizacion" name="hora"
+                                       aria-describedby="error-hora" required>
+                                <p class="error-campo" id="error-hora" hidden></p>
+                            </div>
+                        </div>
+
+                        <div>
+                            <label for="id-direccion-cotizacion">Dirección del evento *</label>
+                            <input type="text" id="id-direccion-cotizacion" name="direccion"
+                                   placeholder="Ej.: Av. Colón 1234"
+                                   autocomplete="street-address" minlength="5" maxlength="120"
+                                   aria-describedby="error-direccion" required>
+                            <p class="error-campo" id="error-direccion" hidden></p>
+                        </div>
+
+                        <div>
+                            <label for="id-localidad-cotizacion">Localidad *</label>
+                            <input type="text" id="id-localidad-cotizacion" name="localidad"
+                                   placeholder="Ej.: Córdoba"
+                                   autocomplete="address-level2" minlength="3" maxlength="60"
+                                   aria-describedby="error-localidad" required>
+                            <p class="error-campo" id="error-localidad" hidden></p>
+                        </div>
+                    </fieldset>
+
+                    <div class="columna-servicios-obs">
+                        <fieldset class="servicios-adicionales">
+                            <legend>Servicios adicionales</legend>
+
+                            <label>
+                                <input type="checkbox" name="servicios" value="flete"> Flete
+                            </label>
+                            <label>
+                                <input type="checkbox" name="servicios" value="armado"> Armado
+                            </label>
+                            <label>
+                                <input type="checkbox" name="servicios" value="desarmado"> Desarmado
+                            </label>
+                        </fieldset>
+
+                        <fieldset class="observaciones">
+                            <legend>Observaciones</legend>
+                            <label for="id-observaciones-cotizacion" class="sr-only">Observaciones</label>
+                            <textarea id="id-observaciones-cotizacion" name="observaciones"
+                                      maxlength="500" aria-describedby="error-observaciones"
+                                      placeholder="Contanos si necesitás algo más..."></textarea>
+                            <p class="error-campo" id="error-observaciones" hidden></p>
+                        </fieldset>
+                    </div>
+                </div>
+            </div>
+
+            <!-- SECCIÓN DERECHA: RESUMEN DEL PEDIDO -->
+            <aside class="resumen-pedido" aria-labelledby="id-titulo-resumen">
+                <h2 id="id-titulo-resumen">Resumen del pedido</h2>
+
+                <dl class="desglose-precios" id="desglose-precios"></dl>
+
+                <div class="total-destacado" aria-live="polite" aria-atomic="true">
+                    <small>TOTAL ESTIMADO</small>
+                    <p class="monto" id="total-estimado">$ 0,00</p>
+                </div>
+
+                <p class="aclaracion-legal">
+                    * El precio final será confirmado por Mola Eventos según disponibilidad y características del evento.
+                </p>
+
+                <button type="submit" class="btn-cotizar" id="boton-solicitar">SOLICITAR COTIZACIÓN</button>
+
+                <p class="nota-envio">
+                    <small>Se abrirá WhatsApp con tu pedido listo para enviar.</small>
+                </p>
+
+                <p class="seguridad"><small>Tu información está protegida.</small></p>
+            </aside>
+        </form>
+
+        <!-- CONFIRMACIÓN (aparece luego de enviar) -->
+        <section class="confirmacion" id="confirmacion" tabindex="-1"
+                 aria-labelledby="id-titulo-confirmacion" hidden>
+            <h2 id="id-titulo-confirmacion">Tu solicitud está lista para enviar</h2>
+            <p>
+                Abrimos WhatsApp con el detalle de tu pedido. Para completar la
+                solicitud, enviá el mensaje desde la conversación.
+            </p>
+            <p>
+                ¿No se abrió?
+                <a id="enlace-whatsapp" href="#" target="_blank" rel="noopener noreferrer">Abrir WhatsApp</a>
+            </p>
+            <button type="button" class="boton boton-oscuro" id="vaciar-pedido">Vaciar pedido</button>
+        </section>
+    </main>
+
+    <footer class="pie-sitio">
+        <div class="pie-sitio-contenido">
+            <div>
+                <img class="pie-sitio-logo" src="../recursos/imagenes/logo.png" alt="logo de mola, solo letras" width="100">
+                <p>&copy; 2026 Mola Eventos. Todos los derechos reservados.</p>
+            </div>
+            <div>
+                <h2 class="pie-sitio-titulo">Navegación</h2>
+                <ul>
+                    <li><a href="../index.html">Inicio</a></li>
+                    <li><a href="./catalogo.html">Catálogo</a></li>
+                    <li><a href="./servicios.html">Servicios</a></li>
+                    <li><a href="./sobre-nosotros.html">Sobre nosotros</a></li>
+                </ul>
+            </div>
+            <div>
+                <h2 class="pie-sitio-titulo">Contacto</h2>
+                <a href="./contacto.html">Contacto</a>
+                <address>
+                    <p>3517027534</p>
+                    <p>Instagram/ Facebook: @molaeventos.cba</p>
+                    <p>livingsmola@gmail.com</p>
+                    <p>Córdoba, Argentina</p>
+                </address>
+            </div>
+        </div>
+    </footer>
+
+    <script type="module" src="../js/cotizacion.js"></script>
+    <script type="module" src="../js/menu.js"></script>
+</body>
+</html>

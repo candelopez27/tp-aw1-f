@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/base.css">
+    <link rel="stylesheet" href="../css/servicios.css">
+    <title>Servicios | Mola Eventos</title>
+</head>
+<body>
+    <header class="encabezado-sitio">
+        <a class="enlace-logo" href="../index.html">
+            <img src="../recursos/imagenes/logo.png" alt="Mola Eventos, ir al inicio" width="100">
+        </a>
+        <button type="button" class="boton-menu" id="boton-menu" aria-expanded="false" aria-controls="navegacion-principal">
+            <span class="boton-menu-icono" aria-hidden="true"></span>
+            <span class="sr-only">Menú</span>
+        </button>
+        <nav class="navegacion-principal" id="navegacion-principal" aria-label="Navegación principal">
+            <ul class="menu-principal">
+                <li><a href="../index.html">Inicio</a></li>
+                <li><a href="./catalogo.html">Catálogo</a></li>
+                <li><a href="./servicios.html" aria-current="page">Servicios</a></li>
+                <li><a href="./sobre-nosotros.html">Sobre nosotros</a></li>
+                <li><a href="./contacto.html">Contacto</a></li>
+            </ul>
+        </nav>
+        <div class="acciones-encabezado">
+            <a class="boton boton-oscuro" href="./catalogo.html">Ver catálogo</a>
+            <a href="./cotizacion.html" aria-label="Ver carrito de compras">
+                <img class="icono-carrito" src="../recursos/imagenes/carrito-de-compras.png" alt="" width="30">
+            </a>
+        </div>
+    </header>
+
+    <main class="contenedor-servicios">
+        <nav class="migas-pan" aria-label="Ruta de navegación">
+            <p><small><a href="../index.html">INICIO</a> / <span aria-current="page">SERVICIOS</span></small></p>
+        </nav>
+
+        <section class="presentacion-servicios" aria-labelledby="id-titulo-servicios">
+            <h1 id="id-titulo-servicios">Nuestros servicios</h1>
+            <p>Además de alquilar mobiliario de calidad, nos encargamos de la logística de tu evento de principio a fin.</p>
+        </section>
+
+        <section class="oferta-servicios" aria-labelledby="id-titulo-que-ofrecemos">
+            <h2 id="id-titulo-que-ofrecemos">Qué ofrecemos</h2>
+            <ul>
+                <li>
+                    <h3>Alquiler de mobiliario</h3>
+                    <p>Mesas, sillas, livings, gazebos y carpas para eventos sociales, corporativos e infantiles.</p>
+                </li>
+                <li>
+                    <h3>Flete</h3>
+                    <p>Traslado del mobiliario hasta el lugar del evento, según dirección, fecha y horario.</p>
+                </li>
+                <li>
+                    <h3>Armado y desarmado</h3>
+                    <p>Nuestro equipo arma y desarma en el lugar, para que no tengas que ocuparte de nada.</p>
+                </li>
+            </ul>
+        </section>
+
+        <section class="proceso-alquiler" aria-labelledby="id-titulo-como-alquilar">
+            <h2 id="id-titulo-como-alquilar">Cómo alquilar</h2>
+            <ol>
+                <li>Elegí tus productos en el catálogo.</li>
+                <li>Revisá el resumen de tu pedido.</li>
+                <li>Completá fecha, dirección y datos de contacto.</li>
+                <li>Confirmá con una seña del 20%.</li>
+            </ol>
+            <a class="boton boton-principal" href="./catalogo.html">Empezar a armar mi pedido</a>
+        </section>
+    </main>
+
+    <footer class="pie-sitio">
+        <div class="pie-sitio-contenido">
+            <div>
+                <img class="pie-sitio-logo" src="../recursos/imagenes/logo.png" alt="logo de mola, solo letras" width="100">
+                <p>&copy; 2026 Mola Eventos. Todos los derechos reservados.</p>
+            </div>
+            <div>
+                <h2 class="pie-sitio-titulo">Navegación</h2>
+                <ul>
+                    <li><a href="../index.html">Inicio</a></li>
+                    <li><a href="./catalogo.html">Catálogo</a></li>
+                    <li><a href="./servicios.html">Servicios</a></li>
+                    <li><a href="./sobre-nosotros.html">Sobre nosotros</a></li>
+                </ul>
+            </div>
+            <div>
+                <h2 class="pie-sitio-titulo">Contacto</h2>
+                <a href="./contacto.html">Contacto</a>
+                <address>
+                    <p>3517027534</p>
+                    <p>Instagram/ Facebook: @molaeventos.cba</p>
+                    <p>livingsmola@gmail.com</p>
+                    <p>Córdoba, Argentina</p>
+                </address>
+            </div>
+        </div>
+    </footer>
+    <script type="module" src="../js/menu.js"></script>
+</body>
+</html>
